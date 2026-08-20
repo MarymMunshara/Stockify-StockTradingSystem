@@ -1,0 +1,5 @@
+AAPL|Apple Inc.|225.5|2.4|1000
+MSFT|Microsoft Corp.|510.25|1.8|1000
+GOOGL|Alphabet Inc.|202.75|-0.6|1000
+AMZN|Amazon.com Inc.|231.4|3.1|1000
+TSLA|Tesla Inc.|340.2|-1.25|1000
